@@ -1,0 +1,81 @@
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+  z-index: 9;
+}
+
+.overlay.show {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.favorites-panel {
+  position: fixed;
+  top: 0;
+  right: -400px; 
+  width: 35%;
+  max-width: 420px;
+  height: 100%;
+  background: white;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.2);
+  padding: 24px;
+  z-index: 10;
+  transition: right 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.favorites-panel.open {
+  right: 0; 
+}
+
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+
+.empty-text {
+  color: #555;
+  margin-top: 40px;
+  text-align: center;
+}
+
+
+.favorites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.fav-item {
+  background: #f8f8f8;
+  padding: 14px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.remove-fav-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
